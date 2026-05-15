@@ -1,0 +1,229 @@
+{
+  "study_area": "秀林鄉 / 太魯閣周邊（含蘇花公路沿線及近海區域）",
+  "bbox": [
+    121.4,
+    24.1,
+    121.8,
+    24.25
+  ],
+  "image": {
+    "id": "S2A_MSIL2A_20240827T022531_R046_T51QUG_20240827T053853",
+    "date": "2024-08-27",
+    "cloud_cover": 8.358254
+  },
+  "valid_pixels": 1594495,
+  "training_source": "使用者 KMZ (17 多邊形)",
+  "training_size": 10859,
+  "rf_metrics": {
+    "train_acc": 1.0,
+    "test_acc": 0.8877,
+    "oob_acc": 0.8927,
+    "kappa": 0.8491,
+    "macro_f1": 0.8326,
+    "weighted_f1": 0.8868,
+    "gap": 0.0542
+  },
+  "user_producer_accuracy": [
+    {
+      "class": "Water",
+      "UA(Precision)": 0.997,
+      "PA(Recall)": 0.99,
+      "Commission_err": 0.003,
+      "Omission_err": 0.01,
+      "support": 600
+    },
+    {
+      "class": "Forest",
+      "UA(Precision)": 0.903,
+      "PA(Recall)": 0.88,
+      "Commission_err": 0.097,
+      "Omission_err": 0.12,
+      "support": 600
+    },
+    {
+      "class": "Cropland",
+      "UA(Precision)": 0.849,
+      "PA(Recall)": 0.791,
+      "Commission_err": 0.151,
+      "Omission_err": 0.209,
+      "support": 320
+    },
+    {
+      "class": "Bare/Landslide",
+      "UA(Precision)": 0.794,
+      "PA(Recall)": 0.88,
+      "Commission_err": 0.206,
+      "Omission_err": 0.12,
+      "support": 600
+    },
+    {
+      "class": "Built-up",
+      "UA(Precision)": 0.893,
+      "PA(Recall)": 0.481,
+      "Commission_err": 0.107,
+      "Omission_err": 0.519,
+      "support": 52
+    }
+  ],
+  "external_validation": {
+    "source": "ΔNDVI (enhanced: morphology + min-area)",
+    "source_detail": "震前 Sentinel-2 (2024-02-14) ΔNDVI 差分（形態學清理 + 最小面積過濾）",
+    "pre_image_id": "S2B_MSIL2A_20240214T022819_R046_T51QUG_20240214T064747",
+    "pre_image_date": "2024-02-14",
+    "reference_pixels": 19490,
+    "rf_landslide_pixels": 199703,
+    "intersection": 18644,
+    "recall": 0.9566,
+    "precision": 0.0934,
+    "iou": 0.093
+  },
+  "fn_fp_grid": {
+    "shape": [
+      10,
+      10
+    ],
+    "fn_max_grid": [
+      4,
+      6
+    ],
+    "fn_max_value": 75,
+    "fp_max_grid": [
+      0,
+      7
+    ],
+    "fp_max_value": 8234
+  },
+  "feature_importance": {
+    "B02": 0.1597,
+    "B03": 0.0861,
+    "B04": 0.1285,
+    "B08": 0.18,
+    "B11": 0.2248,
+    "B12": 0.2209
+  },
+  "feature_importance_rank": [
+    "B11",
+    "B12",
+    "B08",
+    "B02",
+    "B04",
+    "B03"
+  ],
+  "class_stats": [
+    {
+      "class_id": 1,
+      "name_en": "Water",
+      "name_zh": "水體",
+      "pixels": 564599,
+      "area_ha": 22584.0,
+      "percentage": 35.41
+    },
+    {
+      "class_id": 2,
+      "name_en": "Forest",
+      "name_zh": "森林",
+      "pixels": 722333,
+      "area_ha": 28893.3,
+      "percentage": 45.3
+    },
+    {
+      "class_id": 3,
+      "name_en": "Cropland",
+      "name_zh": "農田",
+      "pixels": 105433,
+      "area_ha": 4217.3,
+      "percentage": 6.61
+    },
+    {
+      "class_id": 4,
+      "name_en": "Bare/Landslide",
+      "name_zh": "裸地/崩塌",
+      "pixels": 199703,
+      "area_ha": 7988.1,
+      "percentage": 12.52
+    },
+    {
+      "class_id": 5,
+      "name_en": "Built-up",
+      "name_zh": "建物/都市",
+      "pixels": 2427,
+      "area_ha": 97.1,
+      "percentage": 0.15
+    }
+  ],
+  "kmeans_clusters": [
+    {
+      "cluster": 0,
+      "B02": 0.1245,
+      "B03": 0.1478,
+      "B04": 0.1285,
+      "B08": 0.4124,
+      "B11": 0.2772,
+      "B12": 0.1808,
+      "NDVI": 0.5249999761581421,
+      "NDWI": -0.47200000286102295,
+      "count": 435580,
+      "label": "Cropland"
+    },
+    {
+      "cluster": 1,
+      "B02": 0.2375,
+      "B03": 0.2581,
+      "B04": 0.2551,
+      "B08": 0.3676,
+      "B11": 0.3575,
+      "B12": 0.2883,
+      "NDVI": 0.1809999942779541,
+      "NDWI": -0.17499999701976776,
+      "count": 108365,
+      "label": "Built-up"
+    },
+    {
+      "cluster": 2,
+      "B02": 0.1276,
+      "B03": 0.1595,
+      "B04": 0.1305,
+      "B08": 0.5303,
+      "B11": 0.311,
+      "B12": 0.192,
+      "NDVI": 0.6050000190734863,
+      "NDWI": -0.5379999876022339,
+      "count": 444135,
+      "label": "Forest"
+    },
+    {
+      "cluster": 3,
+      "B02": 0.4246,
+      "B03": 0.435,
+      "B04": 0.4312,
+      "B08": 0.5252,
+      "B11": 0.5145,
+      "B12": 0.4374,
+      "NDVI": 0.09799999743700027,
+      "NDWI": -0.09399999678134918,
+      "count": 20938,
+      "label": "Bare/Landslide"
+    },
+    {
+      "cluster": 4,
+      "B02": 0.1903,
+      "B03": 0.1825,
+      "B04": 0.1709,
+      "B08": 0.1688,
+      "B11": 0.1682,
+      "B12": 0.157,
+      "NDVI": -0.006000000052154064,
+      "NDWI": 0.039000000804662704,
+      "count": 584862,
+      "label": "Water"
+    }
+  ],
+  "jm_distance_min": 0.8213298797005161,
+  "kmz_pixel_counts": {
+    "Water": 52106,
+    "Forest": 10991,
+    "Cropland": 1599,
+    "Bare/Landslide": 4322,
+    "Built-up": 260
+  }
+}

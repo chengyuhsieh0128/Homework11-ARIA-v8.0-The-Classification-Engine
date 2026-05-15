@@ -1,0 +1,29 @@
+# Course materials (copyright - not for redistribution)
+Homework-Week12.md
+遙測與空間資訊之分析與應用-0512.pdf
+
+# 練習十一 KML 副本（不適用於本作業 Taroko 範圍）
+KML/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Jupyter execution artefacts
+*.nbconvert.ipynb
+
+# Temporary
+*.tmp
+*.log
